@@ -27,6 +27,10 @@ void loop() {
   digitalWrite(AIN1, HIGH);
   digitalWrite(AIN2, LOW);
   analogWrite(PWMA, 150);
+  
+  digitalWrite(BIN1, HIGH);
+  digitalWrite(BIN2, LOW);
   analogWrite(PWMB, 150);
+  //analogWrite(PWMB, 150);
   
 }
